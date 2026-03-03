@@ -1,0 +1,20 @@
+﻿@using WebUI.Client
+<Router AppAssembly="typeof(Program).Assembly">
+    <Found Context="routeData">
+         <CascadingValue Value="theme" IsFixed="true">
+        <RouteView RouteData="routeData" DefaultLayout="typeof(Layout.MainLayout)" />
+        <FocusOnNavigate RouteData="routeData" Selector="h1" />
+        </CascadingValue>
+    </Found>
+
+    <NotFound>
+        <PageTitle>Not found</PageTitle>
+        <LayoutView Layout="@typeof(Layout.MainLayout)">
+            <p role="alert">Sorry, there's nothing at this address.</p>
+        </LayoutView>
+    </NotFound>
+</Router>
+
+@code {
+    private Theme theme = new Theme();
+}

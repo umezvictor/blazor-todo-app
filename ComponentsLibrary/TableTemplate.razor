@@ -1,0 +1,21 @@
+@typeparam TItem
+
+@{
+    var smallClass = IsSmall ? "table-sm" : "";
+}
+
+<table class="table @smallClass">
+    <thead>
+        <tr>         
+            @TableHeader
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Items)
+        {          
+            <tr @key="item">
+                @RowTemplate(item)
+            </tr>          
+        }
+    </tbody>
+</table>

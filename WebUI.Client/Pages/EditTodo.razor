@@ -1,0 +1,74 @@
+﻿@page "/todo/{id}"
+@using Shared
+@inject IRepository Repository
+@inject IJSRuntime JSRuntime
+@rendermode InteractiveServer
+@inject NavigationManager NavigationManager
+
+<PageTitle>Todos</PageTitle>
+
+@if (isLoading)
+{
+    <p>Loading...</p>
+}
+else if (todoItem == null)
+{
+    <p class="text-danger">Todo not found.</p>
+}
+else
+{
+    <div class="row">
+        <div class="col-md-4">
+            <EditForm Model="@todoItem" FormName="editTodo" OnValidSubmit="UpdateTodo">
+                <DataAnnotationsValidator />
+                <ValidationSummary />
+                <div class="mb-3">
+                    <label for="title" class="form-label">Title</label>
+                    <InputText id="title" class="form-control" @bind-Value="todoItem.Title" />
+                    <ValidationMessage For="() => todoItem.Title" />
+                </div>
+
+                <div class="mb-3 form-check">
+                    <InputCheckbox id="isCompleted" class="form-check-input" @bind-Value="todoItem.IsCompleted" />
+                    <label class="form-check-label" for="isCompleted">Completed</label>
+                </div>
+                <button type="submit" class="btn btn-primary">Update</button>
+                <a href="/" role="button" class="btn btn-danger ms-2">Cancel</a>
+            </EditForm>
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter] public string? Id { get; set; }
+
+    private TodoItem? todoItem;
+    private bool isLoading = true;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        isLoading = true;
+
+        if (!string.IsNullOrWhiteSpace(Id) && Guid.TryParse(Id, out var guid))
+        {
+            todoItem = await Repository.GetByIdAsync(guid, CancellationToken.None);
+        }
+        else
+        {
+            // Option: initialize empty model for "create" scenario or leave null to show not found.
+            todoItem = null;
+        }
+
+        isLoading = false;
+    }
+
+
+    async Task UpdateTodo()
+    {
+        await Repository.UpdateAsync(todoItem!, CancellationToken.None);
+        NavigationManager.NavigateTo("/todos");
+
+    }
+
+   
+}

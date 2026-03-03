@@ -1,0 +1,56 @@
+﻿@page "/todos"
+@using ComponentsLibrary
+@using Shared
+@inject IRepository Repository
+@inject IJSRuntime JSRuntime
+@rendermode InteractiveServer
+@inject NavigationManager NavigationManager
+@inject TodoState TodoState
+
+<PageTitle>Todos</PageTitle>
+<div class="container">
+    <div class="row">
+        <div class="col">
+            <button type="button" class="btn @Theme.ButtonClass" @onclick="ShowModal">
+                Add Todo
+            </button>
+            @if (todos == null)
+            {
+                <p>Loading...</p>
+            }
+            else
+            {             
+                <TableTemplate Items="todos" IsSmall="false">
+                    <TableHeader>
+                        <th>Title</th>
+                        <th>Is Completed</th>
+                        <th>Actions</th>
+                    </TableHeader>
+                     <RowTemplate>
+                        <td>@context.Title</td>
+                        <td>@context.IsCompleted</td>
+                        <td>
+                            <a href="/todo/@context.TodoItemId">View</a>
+                            <a href="todos" class="text-danger ms-2" @onclick="() => DeleteTodoAsync(context.TodoItemId.ToString())">Delete</a>
+                        </td>
+                     </RowTemplate>
+                </TableTemplate>
+            }          
+        </div>
+        
+    </div>
+</div>
+
+<TemplatedDialog OnHideModal="HideModal" Show="ShowModalDialog" Title="Add a new todo" ModalId="exampleModal">   
+        <EditForm Model="TodoItem" OnValidSubmit="AddTodoAsync">
+            <DataAnnotationsValidator />
+            <ValidationSummary />
+            <div class="mb-3">
+                <label for="title" class="form-label">Title</label>
+                <InputText id="title" class="form-control" @bind-Value="TodoItem.Title" />
+                <ValidationMessage For="() => TodoItem.Title" />
+            </div>
+            <button type="submit" class="btn btn-primary">Save</button>
+            <a href="/" role="button" class="btn btn-danger ms-2">Cancel</a>
+        </EditForm>   
+</TemplatedDialog>

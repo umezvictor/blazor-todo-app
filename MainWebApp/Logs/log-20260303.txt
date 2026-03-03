@@ -1,0 +1,109 @@
+[2026-03-03 17:08:25 WRN] The foreign key property 'RefreshToken.UserId1' was created in shadow state because a conflicting property with the simple name 'UserId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+[2026-03-03 17:08:26 WRN] Role ea7444e8-7ecf-413f-bfe5-830b11b85a87 validation failed: DuplicateRoleName.
+[2026-03-03 17:08:26 WRN] Role f21c507f-d1b3-46ea-a300-caa3b9c60aaf validation failed: DuplicateRoleName.
+[2026-03-03 17:08:26 WRN] Role 757c04d1-ee09-4275-9eec-9c67b41c4aa5 validation failed: DuplicateRoleName.
+[2026-03-03 17:11:26 WRN] Unhandled exception rendering component: Object reference not set to an instance of an object.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at WebUI.Client.Pages.Todos.BuildRenderTree(RenderTreeBuilder __builder)
+   at Microsoft.AspNetCore.Components.Rendering.ComponentState.RenderIntoBatch(RenderBatchBuilder batchBuilder, RenderFragment renderFragment, Exception& renderFragmentException)
+[2026-03-03 17:11:26 ERR] Unhandled exception in circuit 'ltk4V0Mq9me4tOsrEbSBLs6xpSmKejUI-y5mQ3X5sz4'.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at WebUI.Client.Pages.Todos.BuildRenderTree(RenderTreeBuilder __builder)
+   at Microsoft.AspNetCore.Components.Rendering.ComponentState.RenderIntoBatch(RenderBatchBuilder batchBuilder, RenderFragment renderFragment, Exception& renderFragmentException)
+[2026-03-03 17:11:26 ERR] An exception occurred while iterating over the results of a query for context type 'MainWebApp.ApplicationDbContext'.
+System.InvalidOperationException: Invalid attempt to call ReadAsync when reader is closed.
+   at Microsoft.Data.Common.ADP.ExceptionWithStackTrace(Exception e)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.InvalidOperationException: Invalid attempt to call ReadAsync when reader is closed.
+   at Microsoft.Data.Common.ADP.ExceptionWithStackTrace(Exception e)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+[2026-03-03 17:11:26 WRN] Unhandled exception rendering component: Invalid attempt to call ReadAsync when reader is closed.
+System.InvalidOperationException: Invalid attempt to call ReadAsync when reader is closed.
+   at Microsoft.Data.Common.ADP.ExceptionWithStackTrace(Exception e)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at MainWebApp.Database.TodoRepository.GetTodoItemsAsync(String userId, CancellationToken cancellationToken) in C:\Users\ChibuzorUmezuruike\source\repos\VictorBlaze\MainWebApp\Database\TodoRepository.cs:line 25
+   at WebUI.Client.Pages.Todos.OnInitializedAsync() in C:\Users\ChibuzorUmezuruike\source\repos\VictorBlaze\WebUI.Client\Pages\Todos.razor:line 76
+   at Microsoft.AspNetCore.Components.ComponentBase.RunInitAndSetParametersAsync()
+   at Microsoft.AspNetCore.Components.RenderTree.Renderer.GetErrorHandledTask(Task taskToHandle, ComponentState owningComponentState)
+[2026-03-03 17:11:26 ERR] Unhandled exception in circuit 'ltk4V0Mq9me4tOsrEbSBLs6xpSmKejUI-y5mQ3X5sz4'.
+System.InvalidOperationException: Invalid attempt to call ReadAsync when reader is closed.
+   at Microsoft.Data.Common.ADP.ExceptionWithStackTrace(Exception e)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at MainWebApp.Database.TodoRepository.GetTodoItemsAsync(String userId, CancellationToken cancellationToken) in C:\Users\ChibuzorUmezuruike\source\repos\VictorBlaze\MainWebApp\Database\TodoRepository.cs:line 25
+   at WebUI.Client.Pages.Todos.OnInitializedAsync() in C:\Users\ChibuzorUmezuruike\source\repos\VictorBlaze\WebUI.Client\Pages\Todos.razor:line 76
+   at Microsoft.AspNetCore.Components.ComponentBase.RunInitAndSetParametersAsync()
+   at Microsoft.AspNetCore.Components.RenderTree.Renderer.GetErrorHandledTask(Task taskToHandle, ComponentState owningComponentState)
+[2026-03-03 17:11:26 ERR] Failed to invoke hub method 'ConnectCircuit'.
+System.ObjectDisposedException: Cannot access a disposed object.
+   at Microsoft.AspNetCore.Components.Server.Circuits.CircuitHost.SetCircuitUser(ClaimsPrincipal user)
+   at Microsoft.AspNetCore.Components.Server.ComponentHub.ConnectCircuit(String circuitIdSecret)
+   at lambda_method207(Closure, Object)
+   at Microsoft.AspNetCore.SignalR.Internal.DefaultHubDispatcher`1.ExecuteMethod(ObjectMethodExecutor methodExecutor, Hub hub, Object[] arguments)
+   at Microsoft.AspNetCore.SignalR.Internal.DefaultHubDispatcher`1.<Invoke>g__ExecuteInvocation|18_0(DefaultHubDispatcher`1 dispatcher, ObjectMethodExecutor methodExecutor, THub hub, Object[] arguments, AsyncServiceScope scope, IHubActivator`1 hubActivator, HubConnectionContext connection, HubMethodInvocationMessage hubMethodInvocationMessage, Boolean isStreamCall)
+[2026-03-03 17:11:54 WRN] The foreign key property 'RefreshToken.UserId1' was created in shadow state because a conflicting property with the simple name 'UserId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+[2026-03-03 17:11:55 WRN] Role 0d501648-3fe1-4841-9900-f2a592e95424 validation failed: DuplicateRoleName.
+[2026-03-03 17:11:55 WRN] Role e1588296-f4c9-4ec1-8103-b7c061f0e801 validation failed: DuplicateRoleName.
+[2026-03-03 17:11:55 WRN] Role 29a267af-61e1-4da0-9ecc-180804a643c1 validation failed: DuplicateRoleName.
+[2026-03-03 17:12:21 WRN] The foreign key property 'RefreshToken.UserId1' was created in shadow state because a conflicting property with the simple name 'UserId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+[2026-03-03 17:12:22 WRN] Role cad106ae-a883-4c79-95b4-5080433ee944 validation failed: DuplicateRoleName.
+[2026-03-03 17:12:22 WRN] Role d89dfba8-736e-4456-8b76-c58901b3488e validation failed: DuplicateRoleName.
+[2026-03-03 17:12:22 WRN] Role 518087a7-44c8-47a8-a09f-35c9925fde2e validation failed: DuplicateRoleName.
+[2026-03-03 17:12:52 WRN] Unhandled exception rendering component: Object reference not set to an instance of an object.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at WebUI.Client.Pages.Todos.BuildRenderTree(RenderTreeBuilder __builder)
+   at Microsoft.AspNetCore.Components.Rendering.ComponentState.RenderIntoBatch(RenderBatchBuilder batchBuilder, RenderFragment renderFragment, Exception& renderFragmentException)
+[2026-03-03 17:12:52 ERR] Unhandled exception in circuit 'WcNnOWYmB1pENMP119iPIchWo7k1ulFv03vGubhVnj8'.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at WebUI.Client.Pages.Todos.BuildRenderTree(RenderTreeBuilder __builder)
+   at Microsoft.AspNetCore.Components.Rendering.ComponentState.RenderIntoBatch(RenderBatchBuilder batchBuilder, RenderFragment renderFragment, Exception& renderFragmentException)
+[2026-03-03 17:12:52 ERR] An exception occurred while iterating over the results of a query for context type 'MainWebApp.ApplicationDbContext'.
+System.InvalidOperationException: Invalid attempt to call ReadAsync when reader is closed.
+   at Microsoft.Data.Common.ADP.ExceptionWithStackTrace(Exception e)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.InvalidOperationException: Invalid attempt to call ReadAsync when reader is closed.
+   at Microsoft.Data.Common.ADP.ExceptionWithStackTrace(Exception e)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+[2026-03-03 17:12:52 WRN] Unhandled exception rendering component: Invalid attempt to call ReadAsync when reader is closed.
+System.InvalidOperationException: Invalid attempt to call ReadAsync when reader is closed.
+   at Microsoft.Data.Common.ADP.ExceptionWithStackTrace(Exception e)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at MainWebApp.Database.TodoRepository.GetTodoItemsAsync(String userId, CancellationToken cancellationToken) in C:\Users\ChibuzorUmezuruike\source\repos\VictorBlaze\MainWebApp\Database\TodoRepository.cs:line 25
+   at WebUI.Client.Pages.Todos.OnInitializedAsync() in C:\Users\ChibuzorUmezuruike\source\repos\VictorBlaze\WebUI.Client\Pages\Todos.razor:line 76
+   at Microsoft.AspNetCore.Components.ComponentBase.RunInitAndSetParametersAsync()
+   at Microsoft.AspNetCore.Components.RenderTree.Renderer.GetErrorHandledTask(Task taskToHandle, ComponentState owningComponentState)
+[2026-03-03 17:12:52 ERR] Unhandled exception in circuit 'WcNnOWYmB1pENMP119iPIchWo7k1ulFv03vGubhVnj8'.
+System.InvalidOperationException: Invalid attempt to call ReadAsync when reader is closed.
+   at Microsoft.Data.Common.ADP.ExceptionWithStackTrace(Exception e)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at MainWebApp.Database.TodoRepository.GetTodoItemsAsync(String userId, CancellationToken cancellationToken) in C:\Users\ChibuzorUmezuruike\source\repos\VictorBlaze\MainWebApp\Database\TodoRepository.cs:line 25
+   at WebUI.Client.Pages.Todos.OnInitializedAsync() in C:\Users\ChibuzorUmezuruike\source\repos\VictorBlaze\WebUI.Client\Pages\Todos.razor:line 76
+   at Microsoft.AspNetCore.Components.ComponentBase.RunInitAndSetParametersAsync()
+   at Microsoft.AspNetCore.Components.RenderTree.Renderer.GetErrorHandledTask(Task taskToHandle, ComponentState owningComponentState)
+[2026-03-03 17:14:58 WRN] The foreign key property 'RefreshToken.UserId1' was created in shadow state because a conflicting property with the simple name 'UserId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+[2026-03-03 17:14:59 WRN] Role 99757df6-eede-45a5-b413-7d35700e392a validation failed: DuplicateRoleName.
+[2026-03-03 17:14:59 WRN] Role 5490b9c4-7774-4111-928d-cc7d5dbfc8c1 validation failed: DuplicateRoleName.
+[2026-03-03 17:14:59 WRN] Role 8bee7e4f-2d1e-4133-9a86-6fad302c4a97 validation failed: DuplicateRoleName.
+[2026-03-03 17:18:32 WRN] The foreign key property 'RefreshToken.UserId1' was created in shadow state because a conflicting property with the simple name 'UserId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+[2026-03-03 17:18:33 WRN] Role 88c511ac-93d3-4e05-8a46-62bf5bd2357f validation failed: DuplicateRoleName.
+[2026-03-03 17:18:33 WRN] Role 7a9fd435-470d-4e77-99f9-01700fbd69a1 validation failed: DuplicateRoleName.
+[2026-03-03 17:18:33 WRN] Role c52d6a4a-a9b0-4b0e-bfb8-0273c9bd8f66 validation failed: DuplicateRoleName.
+[2026-03-03 17:39:19 WRN] The foreign key property 'RefreshToken.UserId1' was created in shadow state because a conflicting property with the simple name 'UserId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+[2026-03-03 17:39:20 WRN] Role d141cdc6-038f-4b92-a362-792ca16ada12 validation failed: DuplicateRoleName.
+[2026-03-03 17:39:20 WRN] Role b9643732-341d-493f-8564-55aeb981c035 validation failed: DuplicateRoleName.
+[2026-03-03 17:39:20 WRN] Role 21493c73-bb2d-46d3-818e-270130828800 validation failed: DuplicateRoleName.
